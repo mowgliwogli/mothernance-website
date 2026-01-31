@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Mother Nance</title>
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍞</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #D4854A;
+            --primary-dark: #B86B32;
+            --primary-light: #F5DCC8;
+            --bg: #FDF8F3;
+            --text: #2D2418;
+            --text-secondary: #7A6F61;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            margin-bottom: 32px;
+        }
+        .back-link:hover { text-decoration: underline; }
+        h1 {
+            font-family: 'Fraunces', serif;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .intro {
+            font-size: 18px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 22px;
+            font-weight: 600;
+            margin: 32px 0 16px;
+            color: var(--primary-dark);
+        }
+        p { margin-bottom: 16px; }
+        .faq-item {
+            background: white;
+            padding: 20px 24px;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(45, 36, 24, 0.06);
+        }
+        .faq-item h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .faq-item p {
+            color: var(--text-secondary);
+            margin-bottom: 0;
+            font-size: 15px;
+        }
+        .contact-box {
+            background: var(--primary-light);
+            padding: 32px;
+            border-radius: 16px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        .contact-box h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+        .contact-box p {
+            margin-bottom: 20px;
+        }
+        .email-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .email-btn:hover {
+            transform: translateY(-2px);
+        }
+        footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #E8DFD4;
+            text-align: center;
+        }
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin: 0 16px;
+            font-size: 14px;
+        }
+        footer a:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="back-link">← Back to Home</a>
+        
+        <h1>Support</h1>
+        <p class="intro">Need help with Mother Nance? Find answers to common questions below or get in touch.</p>
+        
+        <h2>Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <h3>How do I back up my data?</h3>
+            <p>Go to Settings → Export Data to create a backup file. You can save this file to your device, iCloud Drive, or share it via email or AirDrop.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Will my data sync across devices?</h3>
+            <p>Yes! Enable iCloud sync in Settings → iCloud to automatically sync your starters, recipes, and sessions across all your Apple devices signed into the same iCloud account.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>How do I set up feeding reminders?</h3>
+            <p>When adding or editing a starter, enable notifications and choose your preferred schedule. Make sure you've allowed notifications for Mother Nance in your device's Settings.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Can I import recipes?</h3>
+            <p>Yes! In the Recipes tab, tap the import button and paste a recipe in JSON format. You can also copy an existing recipe as a starting point for a new one.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>How do I track a multi-day bake?</h3>
+            <p>Start a Session from any recipe. The session tracks your progress through each phase (mixing, bulk fermentation, shaping, proofing, baking) with timers and notes.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>What happens if I delete the app?</h3>
+            <p>Deleting the app removes all local data. If you have iCloud sync enabled, your data will be preserved in iCloud and restored when you reinstall. We recommend exporting a backup before deleting.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3>Is there a limit to how many starters/recipes I can have?</h3>
+            <p>You can track up to 10 starters. There's no limit on recipes or baking sessions.</p>
+        </div>
+        
+        <div class="contact-box">
+            <h3>Still need help?</h3>
+            <p>We're happy to assist with any questions or issues.</p>
+            <a href="mailto:support@mothernance.com" class="email-btn">Email Support</a>
+        </div>
+        
+        <h2>Bug Reports & Feature Requests</h2>
+        <p>Found a bug or have an idea to improve Mother Nance? We'd love to hear from you! Please email us with details about what you experienced or what feature you'd like to see.</p>
+        
+        <footer>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>

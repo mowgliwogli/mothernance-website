@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mother Nance - Sourdough Tracker</title>
+    <meta name="description" content="Track your sourdough starters, recipes, and baking sessions with Mother Nance for iOS.">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍞</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #D4854A;
+            --primary-dark: #B86B32;
+            --primary-light: #F5DCC8;
+            --bg: #FDF8F3;
+            --text: #2D2418;
+            --text-secondary: #7A6F61;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'DM Sans', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 24px;
+            text-align: center;
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            margin: 0 auto 32px;
+            box-shadow: 0 10px 40px rgba(212, 133, 74, 0.3);
+        }
+        h1 {
+            font-family: 'Fraunces', serif;
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        .tagline {
+            font-size: 20px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin: 48px 0;
+            text-align: left;
+        }
+        .feature {
+            background: white;
+            padding: 24px;
+            border-radius: 16px;
+            box-shadow: 0 2px 12px rgba(45, 36, 24, 0.08);
+        }
+        .feature-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+        .feature h3 {
+            font-family: 'Fraunces', serif;
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+        .feature p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+        .app-store-btn {
+            display: inline-block;
+            background: var(--text);
+            color: white;
+            padding: 16px 32px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .app-store-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(45, 36, 24, 0.2);
+        }
+        .coming-soon {
+            background: var(--primary);
+        }
+        footer {
+            margin-top: 80px;
+            padding-top: 32px;
+            border-top: 1px solid #E8DFD4;
+        }
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin: 0 16px;
+            font-size: 14px;
+        }
+        footer a:hover {
+            color: var(--primary);
+        }
+        .copyright {
+            margin-top: 24px;
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 36px; }
+            .tagline { font-size: 18px; }
+            .container { padding: 40px 20px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🍞</div>
+        <h1>Mother Nance</h1>
+        <p class="tagline">Your personal sourdough companion</p>
+        
+        <a href="#" class="app-store-btn coming-soon">Coming Soon to App Store</a>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🫙</div>
+                <h3>Track Starters</h3>
+                <p>Monitor up to 10 sourdough starters with feeding schedules and notifications.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📖</div>
+                <h3>Save Recipes</h3>
+                <p>Store your favorite bread recipes with multi-day instructions and photos.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⏱️</div>
+                <h3>Baking Sessions</h3>
+                <p>Track active bakes with timers, phase tracking, and detailed notes.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">☁️</div>
+                <h3>iCloud Sync</h3>
+                <p>Keep your data synced across all your devices automatically.</p>
+            </div>
+        </div>
+        
+        <footer>
+            <nav>
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Use</a>
+                <a href="/support">Support</a>
+            </nav>
+            <p class="copyright">© 2025 Mother Nance. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
